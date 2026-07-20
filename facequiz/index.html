@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaceQuiz</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/jonathan-t.-gotianun_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/jacqueline-s.-fernandez_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/lourdes-josephine-gotianun-yap_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/isabelle-gotianun-yap_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/joseph-m.-yap_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/rhoda-a.-huang_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/imelda-b.-capistrano_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/gregorio-u.-kilayko_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/ewb-bod-2025_andy-suratos.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/atty.-benedicto-m.-valerio%2C-jr._web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/cristina-q.-orbeta_web.jpg">
+    <link rel="preload" as="image" href="https://www.eastwestbanker.com/sites/default/files/2025-05/jerry-ngo_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-07/jacqueline-s.-fernandez_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/rafael-s.-algarra-jr._web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/zenaida-a.-ong_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/atty.-juan-alfonso-d.-suarez_web.jpg">
+    <link rel="preload" as="image" href="https://www.eastwestbanker.com/sites/default/files/2025-05/ivy-b.-uy_web.jpg">
+    <link rel="preload" as="image" href="https://www.eastwestbanker.com/sites/default/files/2025-05/noli-gomez.png">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/grace-n.-ang_web_0.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-07/norman-martin-c.-reyes_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/renato-p.-peralta_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/daniel-l.-ang-tan-chai_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/sree-barani-sundaram_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/annaliza-g.-tan-cimafranca_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/atty.-emma-b.-co_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/atty.-amy-belen-r.-dio_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/harold-benjamin-g.-libarnes_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/arnold-stephen-h.-saniano_web.jpg">
+    <link rel="preload" as="image"
+        href="https://www.eastwestbanker.com/sites/default/files/2025-05/atty.-m.-buban_3.jpg">
+</head>
+
+<body class="bg">
+    <div class="screen mainScreen">
+        <div class="questionArea">
+            <p class="questionCounter">1 of 10</p>
+            <p class="questionText">Who is this person?</p>
+            <img class="questionImage" src="" alt="Question Image Here">
+            <div class="responseBox hidden">
+                <p class="responseMessage">Response here</p>
+                <button type="button" class="nextButton">Next</button>
+            </div>
+        </div>
+        <div class="choiceArea">
+            <div class="choice">
+                <h2 class="choiceText"></h2>
+                <p class="choiceSubtext"></p>
+            </div>
+            <div class="choice">
+                <h2 class="choiceText"></h2>
+                <p class="choiceSubtext"></p>
+            </div>
+            <div class="choice">
+                <h2 class="choiceText"></h2>
+                <p class="choiceSubtext"></p>
+            </div>
+            <div class="choice">
+                <h2 class="choiceText"></h2>
+                <p class="choiceSubtext"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="screen resultScreen">
+        <h1 class="resultMessage">Congrats</h1>
+        <p class="finalScore">You got _ of _</p>
+        <button type="button" class="replayButton">Play again</button>
+    </div>
+
+    <script src="people.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

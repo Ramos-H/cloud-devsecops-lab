@@ -1,0 +1,163 @@
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Increase line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root,
+#__next {
+  isolation: isolate;
+}
+
+.bg {
+  min-width: 100svw;
+  min-height: 100svh;
+  width: 100svw;
+  height: 100svh;
+  max-width: 100svw;
+  max-height: 100svh;
+  /* background-color: gray; */
+}
+
+.screen {
+  min-width: 100%;
+  min-height: 100%;
+  width: 100%;
+  height: 100%;
+}
+
+.questionArea {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.questionImage {
+  height: 80%;
+  width: auto;
+}
+
+.responseBox {
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+}
+
+.choiceArea {
+  height: 20%;
+  display: flex;
+  justify-content: space-between;
+  gap: 2px;
+}
+
+.choice {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  border: 1px solid black;
+}
+
+.choice:hover {
+  background-color: grey;
+}
+
+.choice.correct {
+  background-color: greenyellow;
+}
+
+.choice.incorrect {
+  background-color: red;
+}
+
+.resultScreen {
+  min-height: 100svh;
+  min-width: 100svw;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px;
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.hidden {
+  visibility: hidden;
+}
+
+.vanished {
+  display: none;
+}
